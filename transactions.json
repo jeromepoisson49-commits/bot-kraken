@@ -138,5 +138,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-11-28T16:55:51.840509+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Canton",
+        "paire": "CCEUR",
+        "prix_achat": 0.06654,
+        "prix_vente": 0.06784,
+        "quantite": 150.28554253080853,
+        "montant_eur": 10.19537120529005,
+        "frais_eur": 0.0,
+        "gain_perte": 0.1953712052900496,
+        "date": "2026-11-28T17:39:49.503364+00:00"
     }
 ]
