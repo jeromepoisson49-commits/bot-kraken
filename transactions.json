@@ -270,5 +270,17 @@
         "frais_eur": 0.0,
         "gain_perte": 0.125838926174497,
         "date": "2026-11-29T16:04:22.792791+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Cardano",
+        "paire": "ADAEUR",
+        "prix_achat": 0.131821,
+        "prix_vente": 0.133056,
+        "quantite": 75.86044712147533,
+        "montant_eur": 10.093687652195023,
+        "frais_eur": 0.0,
+        "gain_perte": 0.09368765219502251,
+        "date": "2026-11-29T16:52:48.572510+00:00"
     }
 ]
