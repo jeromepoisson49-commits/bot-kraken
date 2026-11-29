@@ -212,5 +212,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-11-29T10:36:26.736748+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Monero",
+        "paire": "XXMRZEUR",
+        "prix_achat": 381.79,
+        "prix_vente": 386.26,
+        "quantite": 0.026192409439744362,
+        "montant_eur": 10.117080070195657,
+        "frais_eur": 0.0,
+        "gain_perte": 0.11708007019565692,
+        "date": "2026-11-29T11:30:21.205100+00:00"
     }
 ]
