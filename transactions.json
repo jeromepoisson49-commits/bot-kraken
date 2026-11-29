@@ -246,5 +246,29 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-11-29T13:37:06.916045+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Ondo",
+        "paire": "ONDOEUR",
+        "prix_achat": 0.25478,
+        "prix_vente": 0.25684,
+        "quantite": 39.24954863019075,
+        "montant_eur": 10.080854070178193,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08085407017819257,
+        "date": "2026-11-29T16:04:20.131300+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Pump.fun",
+        "paire": "PUMPEUR",
+        "prix_achat": 0.002384,
+        "prix_vente": 0.002414,
+        "quantite": 4194.6308724832215,
+        "montant_eur": 10.125838926174497,
+        "frais_eur": 0.0,
+        "gain_perte": 0.125838926174497,
+        "date": "2026-11-29T16:04:22.792791+00:00"
     }
 ]
