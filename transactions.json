@@ -172,5 +172,25 @@
         "frais_eur": 0.0,
         "gain_perte": 0.4695787831513272,
         "date": "2026-11-29T00:11:18.552403+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Cardano",
+        "paire": "ADAEUR",
+        "prix_achat": 0.131821,
+        "quantite": 75.86044712147533,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-11-29T05:37:08.692808+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Shiba Inu",
+        "paire": "SHIBEUR",
+        "prix_achat": 3.238e-06,
+        "quantite": 3088326.1272390364,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-11-29T05:37:11.127855+00:00"
     }
 ]
