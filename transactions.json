@@ -412,5 +412,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-11-30T15:45:22.551813+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Aster",
+        "paire": "ASTEREUR",
+        "prix_achat": 0.42801,
+        "prix_vente": 0.43155,
+        "quantite": 23.363940094857597,
+        "montant_eur": 10.082708347935796,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08270834793579596,
+        "date": "2026-11-30T16:43:58.685249+00:00"
     }
 ]
