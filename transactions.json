@@ -322,5 +322,29 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-11-30T00:27:02.653910+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Zcash",
+        "paire": "XZECZEUR",
+        "prix_achat": 690.878,
+        "prix_vente": 705.452,
+        "quantite": 0.014474335555626319,
+        "montant_eur": 10.210948966387697,
+        "frais_eur": 0.0,
+        "gain_perte": 0.2109489663876971,
+        "date": "2026-11-30T01:55:50.584361+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Ethena",
+        "paire": "ENAEUR",
+        "prix_achat": 0.0905,
+        "prix_vente": 0.0913,
+        "quantite": 110.49723756906077,
+        "montant_eur": 10.088397790055248,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08839779005524839,
+        "date": "2026-11-30T01:55:53.982915+00:00"
     }
 ]
