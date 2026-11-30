@@ -380,5 +380,15 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-11-30T02:54:51.628380+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Hedera",
+        "paire": "HBAREUR",
+        "prix_achat": 0.04731,
+        "quantite": 211.3718030014796,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-11-30T05:16:49.850457+00:00"
     }
 ]
