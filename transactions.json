@@ -346,5 +346,39 @@
         "frais_eur": 0.0,
         "gain_perte": 0.08839779005524839,
         "date": "2026-11-30T01:55:53.982915+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Avalanche",
+        "paire": "AVAXEUR",
+        "prix_achat": 5.799,
+        "prix_vente": 5.903,
+        "quantite": 1.724435247456458,
+        "montant_eur": 10.17934126573547,
+        "frais_eur": 0.0,
+        "gain_perte": 0.17934126573547005,
+        "date": "2026-11-30T02:54:48.909948+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Quant",
+        "paire": "QNTEUR",
+        "prix_achat": 124.19,
+        "prix_vente": 126.45,
+        "quantite": 0.08052178114179886,
+        "montant_eur": 10.181979225380466,
+        "frais_eur": 0.0,
+        "gain_perte": 0.1819792253804664,
+        "date": "2026-11-30T02:54:49.388846+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Midnight",
+        "paire": "NIGHTEUR",
+        "prix_achat": 0.0484,
+        "quantite": 206.61157024793388,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-11-30T02:54:51.628380+00:00"
     }
 ]
