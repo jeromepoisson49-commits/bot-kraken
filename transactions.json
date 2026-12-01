@@ -460,5 +460,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.1665939837506265,
         "date": "2026-12-01T02:58:11.773944+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "WhiteBIT Coin",
+        "paire": "WBTEUR",
+        "prix_achat": 56.38,
+        "quantite": 0.17736786094359702,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-01T16:31:06.165994+00:00"
     }
 ]
