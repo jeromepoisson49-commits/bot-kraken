@@ -448,5 +448,17 @@
         "frais_eur": 0.0,
         "gain_perte": 0.10779961953075556,
         "date": "2026-11-30T23:42:32.677533+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Chainlink",
+        "paire": "LINKEUR",
+        "prix_achat": 8.43848,
+        "prix_vente": 8.57906,
+        "quantite": 1.1850475441074695,
+        "montant_eur": 10.166593983750627,
+        "frais_eur": 0.0,
+        "gain_perte": 0.1665939837506265,
+        "date": "2026-12-01T02:58:11.773944+00:00"
     }
 ]
