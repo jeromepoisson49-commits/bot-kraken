@@ -534,5 +534,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-03T18:11:43.281595+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Arbitrum",
+        "paire": "ARBEUR",
+        "prix_achat": 0.1077,
+        "prix_vente": 0.1087,
+        "quantite": 92.85051067780873,
+        "montant_eur": 10.09285051067781,
+        "frais_eur": 0.0,
+        "gain_perte": 0.0928505106778097,
+        "date": "2026-12-03T20:12:12.808761+00:00"
     }
 ]
