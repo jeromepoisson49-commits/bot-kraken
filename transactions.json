@@ -514,5 +514,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.5195076152722713,
         "date": "2026-12-02T21:37:01.639815+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "PAX Gold",
+        "paire": "PAXGEUR",
+        "prix_achat": 3462.59,
+        "quantite": 0.0028880115751503932,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-03T13:43:16.572129+00:00"
     }
 ]
