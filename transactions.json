@@ -556,5 +556,15 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-03T23:51:50.010102+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Sui",
+        "paire": "SUIEUR",
+        "prix_achat": 0.5888,
+        "quantite": 16.983695652173914,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-04T10:43:05.345803+00:00"
     }
 ]
