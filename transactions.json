@@ -650,5 +650,29 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-05T01:55:29.845272+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Shiba Inu",
+        "paire": "SHIBEUR",
+        "prix_achat": 2.644e-06,
+        "prix_vente": 2.667e-06,
+        "quantite": 3782148.2602118,
+        "montant_eur": 10.086989409984872,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08698940998487181,
+        "date": "2026-12-05T02:52:42.811184+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Polkadot",
+        "paire": "DOTEUR",
+        "prix_achat": 0.4503,
+        "prix_vente": 0.4602,
+        "quantite": 22.20741727737064,
+        "montant_eur": 10.21985343104597,
+        "frais_eur": 0.0,
+        "gain_perte": 0.21985343104596922,
+        "date": "2026-12-05T02:52:45.382408+00:00"
     }
 ]
