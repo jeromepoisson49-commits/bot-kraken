@@ -718,5 +718,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.10666537960326217,
         "date": "2026-12-05T08:53:30.291527+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Mantle",
+        "paire": "MNTEUR",
+        "prix_achat": 0.2466,
+        "quantite": 40.551500405515,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-05T22:59:18.090256+00:00"
     }
 ]
