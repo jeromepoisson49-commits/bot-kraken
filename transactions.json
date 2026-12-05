@@ -674,5 +674,25 @@
         "frais_eur": 0.0,
         "gain_perte": 0.21985343104596922,
         "date": "2026-12-05T02:52:45.382408+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "NEAR Protocol",
+        "paire": "NEAREUR",
+        "prix_achat": 2.606,
+        "quantite": 3.8372985418265544,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-05T05:45:16.730154+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Ondo",
+        "paire": "ONDOEUR",
+        "prix_achat": 0.20719,
+        "quantite": 48.264877648535155,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-05T05:45:18.368830+00:00"
     }
 ]
