@@ -796,5 +796,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.08456097892040404,
         "date": "2026-12-06T18:26:28.346431+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Polkadot",
+        "paire": "DOTEUR",
+        "prix_achat": 0.4868,
+        "quantite": 20.542317173377157,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-06T20:22:09.287516+00:00"
     }
 ]
