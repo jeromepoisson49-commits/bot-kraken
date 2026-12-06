@@ -784,5 +784,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-06T12:27:03.928867+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "PAX Gold",
+        "paire": "PAXGEUR",
+        "prix_achat": 3462.59,
+        "prix_vente": 3491.87,
+        "quantite": 0.0028880115751503932,
+        "montant_eur": 10.084560978920404,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08456097892040404,
+        "date": "2026-12-06T18:26:28.346431+00:00"
     }
 ]
