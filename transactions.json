@@ -850,5 +850,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-08T00:25:19.914146+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Algorand",
+        "paire": "ALGOEUR",
+        "prix_achat": 0.1014,
+        "prix_vente": 0.10223,
+        "quantite": 98.61932938856016,
+        "montant_eur": 10.081854043392505,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08185404339250546,
+        "date": "2026-12-08T02:49:16.864469+00:00"
     }
 ]
