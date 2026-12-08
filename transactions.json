@@ -874,5 +874,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.09654889071487283,
         "date": "2026-12-08T03:47:41.876042+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Zcash",
+        "paire": "XZECZEUR",
+        "prix_achat": 708.305,
+        "quantite": 0.014118211787295023,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-08T11:41:20.588000+00:00"
     }
 ]
