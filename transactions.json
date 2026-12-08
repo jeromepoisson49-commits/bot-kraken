@@ -884,5 +884,15 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-08T11:41:20.588000+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Pepe",
+        "paire": "PEPEEUR",
+        "prix_achat": 3.404e-06,
+        "quantite": 2937720.3290246767,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-08T16:15:11.894801+00:00"
     }
 ]
