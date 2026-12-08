@@ -904,5 +904,29 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-08T17:26:43.137259+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Pepe",
+        "paire": "PEPEEUR",
+        "prix_achat": 3.404e-06,
+        "prix_vente": 3.452e-06,
+        "quantite": 2937720.3290246767,
+        "montant_eur": 10.141010575793185,
+        "frais_eur": 0.0,
+        "gain_perte": 0.1410105757931852,
+        "date": "2026-12-08T18:18:00.121105+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Ethena",
+        "paire": "ENAEUR",
+        "prix_achat": 0.08884,
+        "prix_vente": 0.09498,
+        "quantite": 112.56190904997749,
+        "montant_eur": 10.69113012156686,
+        "frais_eur": 0.0,
+        "gain_perte": 0.6911301215668608,
+        "date": "2026-12-08T18:18:00.335122+00:00"
     }
 ]
