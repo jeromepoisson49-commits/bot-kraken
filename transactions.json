@@ -970,5 +970,39 @@
         "frais_eur": 0.0,
         "gain_perte": 0.08563823631524237,
         "date": "2026-12-09T11:51:19.383794+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Zcash",
+        "paire": "XZECZEUR",
+        "prix_achat": 708.305,
+        "prix_vente": 719.787,
+        "quantite": 0.014118211787295023,
+        "montant_eur": 10.162105307741722,
+        "frais_eur": 0.0,
+        "gain_perte": 0.16210530774172227,
+        "date": "2026-12-09T13:11:51.988787+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Chainlink",
+        "paire": "LINKEUR",
+        "prix_achat": 6.8414,
+        "quantite": 1.4616891279562663,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-09T13:11:52.528131+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Aave",
+        "paire": "AAVEEUR",
+        "prix_achat": 81.66,
+        "prix_vente": 82.7,
+        "quantite": 0.12245897624295861,
+        "montant_eur": 10.127357335292677,
+        "frais_eur": 0.0,
+        "gain_perte": 0.12735733529267712,
+        "date": "2026-12-09T13:11:55.750407+00:00"
     }
 ]
