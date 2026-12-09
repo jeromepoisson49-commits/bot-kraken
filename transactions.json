@@ -958,5 +958,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-09T00:28:59.339314+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Bitcoin Cash",
+        "paire": "BCHEUR",
+        "prix_achat": 172.82,
+        "prix_vente": 174.3,
+        "quantite": 0.057863673185973845,
+        "montant_eur": 10.085638236315242,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08563823631524237,
+        "date": "2026-12-09T11:51:19.383794+00:00"
     }
 ]
