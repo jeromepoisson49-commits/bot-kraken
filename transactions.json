@@ -938,5 +938,25 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-08T21:22:05.298100+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Ethena",
+        "paire": "ENAEUR",
+        "prix_achat": 0.10213,
+        "quantite": 97.91442279447763,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-09T00:28:58.940551+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Aave",
+        "paire": "AAVEEUR",
+        "prix_achat": 81.66,
+        "quantite": 0.12245897624295861,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-09T00:28:59.339314+00:00"
     }
 ]
