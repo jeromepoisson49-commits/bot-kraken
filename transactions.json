@@ -1046,5 +1046,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-10T17:38:56.600191+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Avalanche",
+        "paire": "AVAXEUR",
+        "prix_achat": 5.259,
+        "prix_vente": 5.303,
+        "quantite": 1.9015021867275146,
+        "montant_eur": 10.08366609621601,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08366609621601029,
+        "date": "2026-12-10T20:26:09.915171+00:00"
     }
 ]
