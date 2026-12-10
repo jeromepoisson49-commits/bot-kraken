@@ -1026,5 +1026,25 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-10T12:18:26.033063+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "XRP",
+        "paire": "XXRPZEUR",
+        "prix_achat": 0.73672,
+        "quantite": 13.573677923770225,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-10T17:38:54.309406+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "NEAR Protocol",
+        "paire": "NEAREUR",
+        "prix_achat": 2.499,
+        "quantite": 4.001600640256102,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-10T17:38:56.600191+00:00"
     }
 ]
