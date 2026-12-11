@@ -1068,5 +1068,27 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-11T12:00:43.780287+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Bitcoin Cash",
+        "paire": "BCHEUR",
+        "prix_achat": 168.37,
+        "prix_vente": 170.46,
+        "quantite": 0.059393003504187206,
+        "montant_eur": 10.124131377323751,
+        "frais_eur": 0.0,
+        "gain_perte": 0.12413137732375112,
+        "date": "2026-12-11T16:51:59.905678+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Internet Computer",
+        "paire": "ICPEUR",
+        "prix_achat": 1.392,
+        "quantite": 7.183908045977012,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-11T16:52:02.371939+00:00"
     }
 ]
