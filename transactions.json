@@ -1124,5 +1124,15 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-12T12:43:39.103608+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Zcash",
+        "paire": "XZECZEUR",
+        "prix_achat": 672.816,
+        "quantite": 0.014862904568262347,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-12T21:54:04.900072+00:00"
     }
 ]
