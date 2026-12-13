@@ -1134,5 +1134,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-12T21:54:04.900072+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Zcash",
+        "paire": "XZECZEUR",
+        "prix_achat": 672.816,
+        "prix_vente": 679.782,
+        "quantite": 0.014862904568262347,
+        "montant_eur": 10.103534993222516,
+        "frais_eur": 0.0,
+        "gain_perte": 0.10353499322251558,
+        "date": "2026-12-13T05:29:08.174906+00:00"
     }
 ]
