@@ -1146,5 +1146,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.10353499322251558,
         "date": "2026-12-13T05:29:08.174906+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Morpho",
+        "paire": "MORPHOEUR",
+        "prix_achat": 1.22532,
+        "quantite": 8.161133418209122,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-13T09:17:24.275862+00:00"
     }
 ]
