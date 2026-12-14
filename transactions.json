@@ -1166,5 +1166,29 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-14T01:59:59.275963+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Morpho",
+        "paire": "MORPHOEUR",
+        "prix_achat": 1.22532,
+        "prix_vente": 1.23557,
+        "quantite": 8.161133418209122,
+        "montant_eur": 10.083651617536646,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08365161753664552,
+        "date": "2026-12-14T03:38:38.360403+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Arbitrum",
+        "paire": "ARBEUR",
+        "prix_achat": 0.0926,
+        "prix_vente": 0.0935,
+        "quantite": 107.9913606911447,
+        "montant_eur": 10.09719222462203,
+        "frais_eur": 0.0,
+        "gain_perte": 0.09719222462202914,
+        "date": "2026-12-14T03:38:39.325287+00:00"
     }
 ]
