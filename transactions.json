@@ -1254,5 +1254,29 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-15T14:55:44.931119+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Avalanche",
+        "paire": "AVAXEUR",
+        "prix_achat": 5.16,
+        "prix_vente": 5.211,
+        "quantite": 1.937984496124031,
+        "montant_eur": 10.098837209302326,
+        "frais_eur": 0.0,
+        "gain_perte": 0.0988372093023262,
+        "date": "2026-12-15T19:19:53.759837+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Internet Computer",
+        "paire": "ICPEUR",
+        "prix_achat": 1.31,
+        "prix_vente": 1.356,
+        "quantite": 7.633587786259541,
+        "montant_eur": 10.351145038167939,
+        "frais_eur": 0.0,
+        "gain_perte": 0.35114503816793885,
+        "date": "2026-12-15T19:19:55.979027+00:00"
     }
 ]
