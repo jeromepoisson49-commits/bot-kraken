@@ -1190,5 +1190,25 @@
         "frais_eur": 0.0,
         "gain_perte": 0.09719222462202914,
         "date": "2026-12-14T03:38:39.325287+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Avalanche",
+        "paire": "AVAXEUR",
+        "prix_achat": 5.16,
+        "quantite": 1.937984496124031,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-15T01:01:37.861158+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Pepe",
+        "paire": "PEPEEUR",
+        "prix_achat": 3.257e-06,
+        "quantite": 3070310.1013202337,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-15T01:01:39.225197+00:00"
     }
 ]
