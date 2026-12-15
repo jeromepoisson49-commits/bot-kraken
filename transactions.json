@@ -1210,5 +1210,39 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-15T01:01:39.225197+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Pepe",
+        "paire": "PEPEEUR",
+        "prix_achat": 3.257e-06,
+        "prix_vente": 3.323e-06,
+        "quantite": 3070310.1013202337,
+        "montant_eur": 10.202640466687138,
+        "frais_eur": 0.0,
+        "gain_perte": 0.20264046668713753,
+        "date": "2026-12-15T13:05:05.387889+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Algorand",
+        "paire": "ALGOEUR",
+        "prix_achat": 0.09185,
+        "prix_vente": 0.09267,
+        "quantite": 108.87316276537834,
+        "montant_eur": 10.089275993467611,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08927599346761106,
+        "date": "2026-12-15T13:05:07.067504+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Internet Computer",
+        "paire": "ICPEUR",
+        "prix_achat": 1.31,
+        "quantite": 7.633587786259541,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-15T13:05:07.415098+00:00"
     }
 ]
