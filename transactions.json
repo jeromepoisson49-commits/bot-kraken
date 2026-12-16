@@ -1312,5 +1312,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.10267631711833225,
         "date": "2026-12-16T11:16:50.159579+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Aave",
+        "paire": "AAVEEUR",
+        "prix_achat": 80.15,
+        "quantite": 0.12476606363069244,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-16T12:01:50.234788+00:00"
     }
 ]
