@@ -1300,5 +1300,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-16T10:24:59.353616+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Hyperliquid",
+        "paire": "HYPEEUR",
+        "prix_achat": 59.41,
+        "prix_vente": 60.02,
+        "quantite": 0.168321831341525,
+        "montant_eur": 10.102676317118332,
+        "frais_eur": 0.0,
+        "gain_perte": 0.10267631711833225,
+        "date": "2026-12-16T11:16:50.159579+00:00"
     }
 ]
