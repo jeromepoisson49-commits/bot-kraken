@@ -1362,5 +1362,41 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-16T23:03:04.913974+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Uniswap",
+        "paire": "UNIEUR",
+        "prix_achat": 3.5501,
+        "prix_vente": 3.5804,
+        "quantite": 2.8168220613503845,
+        "montant_eur": 10.085349708458917,
+        "frais_eur": 0.0,
+        "gain_perte": 0.0853497084589172,
+        "date": "2026-12-16T23:36:48.932408+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Pepe",
+        "paire": "PEPEEUR",
+        "prix_achat": 3.364e-06,
+        "prix_vente": 3.391e-06,
+        "quantite": 2972651.6052318667,
+        "montant_eur": 10.080261593341259,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08026159334125893,
+        "date": "2026-12-16T23:36:50.335850+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Sky",
+        "paire": "SKYEUR",
+        "prix_achat": 0.03846,
+        "prix_vente": 0.03891,
+        "quantite": 260.01040041601664,
+        "montant_eur": 10.117004680187208,
+        "frais_eur": 0.0,
+        "gain_perte": 0.11700468018720755,
+        "date": "2026-12-16T23:36:50.684774+00:00"
     }
 ]
