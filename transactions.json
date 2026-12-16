@@ -1332,5 +1332,15 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-16T12:54:08.415668+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Sky",
+        "paire": "SKYEUR",
+        "prix_achat": 0.03846,
+        "quantite": 260.01040041601664,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-16T16:02:50.995423+00:00"
     }
 ]
