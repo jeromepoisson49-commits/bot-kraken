@@ -1322,5 +1322,15 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-16T12:01:50.234788+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Uniswap",
+        "paire": "UNIEUR",
+        "prix_achat": 3.5501,
+        "quantite": 2.8168220613503845,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-16T12:54:08.415668+00:00"
     }
 ]
