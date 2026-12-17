@@ -1488,5 +1488,17 @@
         "frais_eur": 0.0,
         "gain_perte": 0.1955736411576634,
         "date": "2026-12-17T10:08:19.308118+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Ethena",
+        "paire": "ENAEUR",
+        "prix_achat": 0.10213,
+        "prix_vente": 0.1037,
+        "quantite": 97.91442279447763,
+        "montant_eur": 10.15372564378733,
+        "frais_eur": 0.0,
+        "gain_perte": 0.15372564378733067,
+        "date": "2026-12-17T10:50:45.738844+00:00"
     }
 ]
