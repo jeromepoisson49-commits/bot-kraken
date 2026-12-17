@@ -1618,5 +1618,17 @@
         "frais_eur": 0.0,
         "gain_perte": 0.1186225958770013,
         "date": "2026-12-17T17:19:14.607437+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Pepe",
+        "paire": "PEPEEUR",
+        "prix_achat": 3.589e-06,
+        "prix_vente": 3.623e-06,
+        "quantite": 2786291.4460852607,
+        "montant_eur": 10.0947339091669,
+        "frais_eur": 0.0,
+        "gain_perte": 0.09473390916689972,
+        "date": "2026-12-17T17:55:24.064908+00:00"
     }
 ]
