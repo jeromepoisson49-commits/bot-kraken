@@ -1570,5 +1570,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-17T16:00:27.099122+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Hedera",
+        "paire": "HBAREUR",
+        "prix_achat": 0.04369,
+        "prix_vente": 0.04423,
+        "quantite": 228.88532845044634,
+        "montant_eur": 10.12359807736324,
+        "frais_eur": 0.0,
+        "gain_perte": 0.12359807736324058,
+        "date": "2026-12-17T16:41:59.874045+00:00"
     }
 ]
