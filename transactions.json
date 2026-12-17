@@ -1500,5 +1500,65 @@
         "frais_eur": 0.0,
         "gain_perte": 0.15372564378733067,
         "date": "2026-12-17T10:50:45.738844+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Zcash",
+        "paire": "XZECZEUR",
+        "prix_achat": 627.139,
+        "quantite": 0.015945428365960336,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-17T15:21:19.956082+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Chainlink",
+        "paire": "LINKEUR",
+        "prix_achat": 7.02216,
+        "quantite": 1.4240632511933649,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-17T15:21:21.158966+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Cardano",
+        "paire": "ADAEUR",
+        "prix_achat": 0.120419,
+        "quantite": 83.04337355400726,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-17T15:21:23.633908+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Bitcoin Cash",
+        "paire": "BCHEUR",
+        "prix_achat": 172.15,
+        "quantite": 0.05808887598024978,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-17T15:21:24.373656+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Pepe",
+        "paire": "PEPEEUR",
+        "prix_achat": 3.589e-06,
+        "quantite": 2786291.4460852607,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-17T15:21:26.611129+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Aave",
+        "paire": "AAVEEUR",
+        "prix_achat": 86.83,
+        "quantite": 0.11516756881262237,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-17T15:21:27.537885+00:00"
     }
 ]
