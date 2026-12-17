@@ -1582,5 +1582,41 @@
         "frais_eur": 0.0,
         "gain_perte": 0.12359807736324058,
         "date": "2026-12-17T16:41:59.874045+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Chainlink",
+        "paire": "LINKEUR",
+        "prix_achat": 7.02216,
+        "prix_vente": 7.13128,
+        "quantite": 1.4240632511933649,
+        "montant_eur": 10.155393781970218,
+        "frais_eur": 0.0,
+        "gain_perte": 0.15539378197021847,
+        "date": "2026-12-17T17:19:11.718349+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Cardano",
+        "paire": "ADAEUR",
+        "prix_achat": 0.120419,
+        "prix_vente": 0.121976,
+        "quantite": 83.04337355400726,
+        "montant_eur": 10.12929853262359,
+        "frais_eur": 0.0,
+        "gain_perte": 0.12929853262359003,
+        "date": "2026-12-17T17:19:11.895018+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Aave",
+        "paire": "AAVEEUR",
+        "prix_achat": 86.83,
+        "prix_vente": 87.86,
+        "quantite": 0.11516756881262237,
+        "montant_eur": 10.118622595877001,
+        "frais_eur": 0.0,
+        "gain_perte": 0.1186225958770013,
+        "date": "2026-12-17T17:19:14.607437+00:00"
     }
 ]
