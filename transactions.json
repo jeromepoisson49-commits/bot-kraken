@@ -1652,5 +1652,29 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-18T09:11:54.533491+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Ondo",
+        "paire": "ONDOEUR",
+        "prix_achat": 0.19088,
+        "prix_vente": 0.19305,
+        "quantite": 52.38893545683152,
+        "montant_eur": 10.113683989941325,
+        "frais_eur": 0.0,
+        "gain_perte": 0.11368398994132534,
+        "date": "2026-12-18T15:15:52.786968+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Aster",
+        "paire": "ASTEREUR",
+        "prix_achat": 0.37299,
+        "prix_vente": 0.37852,
+        "quantite": 26.810370251213172,
+        "montant_eur": 10.14826134748921,
+        "frais_eur": 0.0,
+        "gain_perte": 0.1482613474892105,
+        "date": "2026-12-18T15:15:52.786999+00:00"
     }
 ]
