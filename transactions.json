@@ -1642,5 +1642,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.17806259856267914,
         "date": "2026-12-17T19:22:42.554460+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Ondo",
+        "paire": "ONDOEUR",
+        "prix_achat": 0.19088,
+        "quantite": 52.38893545683152,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-18T09:11:54.533491+00:00"
     }
 ]
