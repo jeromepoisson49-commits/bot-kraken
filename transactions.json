@@ -1764,5 +1764,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-19T11:46:26.594155+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Sky",
+        "paire": "SKYEUR",
+        "prix_achat": 0.04416,
+        "prix_vente": 0.0453,
+        "quantite": 226.44927536231884,
+        "montant_eur": 10.258152173913043,
+        "frais_eur": 0.0,
+        "gain_perte": 0.258152173913043,
+        "date": "2026-12-19T12:16:55.460744+00:00"
     }
 ]
