@@ -1820,5 +1820,17 @@
         "frais_eur": 0.0,
         "gain_perte": 0.09663901479517634,
         "date": "2026-12-19T18:30:54.591961+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Uniswap",
+        "paire": "UNIEUR",
+        "prix_achat": 4.1551,
+        "prix_vente": 4.2014,
+        "quantite": 2.406680946306948,
+        "montant_eur": 10.11142932781401,
+        "frais_eur": 0.0,
+        "gain_perte": 0.11142932781400994,
+        "date": "2026-12-19T19:49:12.569446+00:00"
     }
 ]
