@@ -1788,5 +1788,25 @@
         "frais_eur": 0.0,
         "gain_perte": 0.08688456764584096,
         "date": "2026-12-19T15:51:29.335579+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Uniswap",
+        "paire": "UNIEUR",
+        "prix_achat": 4.1551,
+        "quantite": 2.406680946306948,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-19T17:27:44.787949+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Ethena",
+        "paire": "ENAEUR",
+        "prix_achat": 0.11693,
+        "quantite": 85.52125203112973,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-19T17:27:46.018115+00:00"
     }
 ]
