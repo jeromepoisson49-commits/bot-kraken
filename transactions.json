@@ -1776,5 +1776,17 @@
         "frais_eur": 0.0,
         "gain_perte": 0.258152173913043,
         "date": "2026-12-19T12:16:55.460744+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Worldcoin",
+        "paire": "WLDEUR",
+        "prix_achat": 0.2417,
+        "prix_vente": 0.2438,
+        "quantite": 41.37360364087712,
+        "montant_eur": 10.086884567645841,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08688456764584096,
+        "date": "2026-12-19T15:51:29.335579+00:00"
     }
 ]
