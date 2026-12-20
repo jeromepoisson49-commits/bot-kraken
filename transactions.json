@@ -1874,5 +1874,29 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-20T11:18:47.513983+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Venice Token",
+        "paire": "VVVEUR",
+        "prix_achat": 27.93,
+        "prix_vente": 28.92,
+        "quantite": 0.35803795202291444,
+        "montant_eur": 10.354457572502687,
+        "frais_eur": 0.0,
+        "gain_perte": 0.35445757250268706,
+        "date": "2026-12-20T13:20:42.435494+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Sky",
+        "paire": "SKYEUR",
+        "prix_achat": 0.04254,
+        "prix_vente": 0.04307,
+        "quantite": 235.07287259050304,
+        "montant_eur": 10.124588622472965,
+        "frais_eur": 0.0,
+        "gain_perte": 0.12458862247296487,
+        "date": "2026-12-20T13:20:42.723911+00:00"
     }
 ]
