@@ -1842,5 +1842,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-20T03:40:33.418039+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Venice Token",
+        "paire": "VVVEUR",
+        "prix_achat": 27.319,
+        "prix_vente": 27.918,
+        "quantite": 0.3660456092829167,
+        "montant_eur": 10.219261319960468,
+        "frais_eur": 0.0,
+        "gain_perte": 0.21926131996046827,
+        "date": "2026-12-20T04:21:37.212814+00:00"
     }
 ]
