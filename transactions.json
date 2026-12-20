@@ -1908,5 +1908,17 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-20T15:38:55.856280+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "Internet Computer",
+        "paire": "ICPEUR",
+        "prix_achat": 1.415,
+        "prix_vente": 1.427,
+        "quantite": 7.067137809187279,
+        "montant_eur": 10.084805653710248,
+        "frais_eur": 0.0,
+        "gain_perte": 0.08480565371024795,
+        "date": "2026-12-20T20:17:50.946478+00:00"
     }
 ]
