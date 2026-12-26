@@ -1964,5 +1964,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.1352177753618271,
         "date": "2026-12-25T21:41:04.414385+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Pump.fun",
+        "paire": "PUMPEUR",
+        "prix_achat": 0.002882,
+        "quantite": 3469.8126301179736,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-26T14:33:38.007035+00:00"
     }
 ]
