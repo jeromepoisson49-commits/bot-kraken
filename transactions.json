@@ -1986,5 +1986,15 @@
         "frais_eur": 0.0,
         "gain_perte": 0.1283830673143651,
         "date": "2026-12-27T01:58:10.361672+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Bittensor",
+        "paire": "TAOEUR",
+        "prix_achat": 164.392,
+        "quantite": 0.060830210715849924,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-28T12:04:29.766268+00:00"
     }
 ]
