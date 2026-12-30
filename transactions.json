@@ -2018,5 +2018,15 @@
         "montant_eur": 10.0,
         "frais_eur": 0.0,
         "date": "2026-12-30T08:30:40.413781+00:00"
+    },
+    {
+        "type": "ACHAT",
+        "crypto": "Chainlink",
+        "paire": "LINKEUR",
+        "prix_achat": 7.14245,
+        "quantite": 1.4000798045488592,
+        "montant_eur": 10.0,
+        "frais_eur": 0.0,
+        "date": "2026-12-30T22:21:15.521533+00:00"
     }
 ]
