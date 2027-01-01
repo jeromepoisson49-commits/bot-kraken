@@ -2040,5 +2040,17 @@
         "frais_eur": 0.0,
         "gain_perte": 0.3885361465603534,
         "date": "2026-12-31T02:52:03.273346+00:00"
+    },
+    {
+        "type": "VENTE",
+        "crypto": "NEAR Protocol",
+        "paire": "NEAREUR",
+        "prix_achat": 2.499,
+        "prix_vente": 2.5529,
+        "quantite": 4.001600640256102,
+        "montant_eur": 10.215686274509803,
+        "frais_eur": 0.0,
+        "gain_perte": 0.21568627450980316,
+        "date": "2027-01-01T11:41:44.030923+00:00"
     }
 ]
