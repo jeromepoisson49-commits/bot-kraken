@@ -1,5 +1,5 @@
 {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "catalogue": [
         {
             "id": "0GEUR",
@@ -2907,7 +2907,7 @@
             "nom": "XBT/EUR",
             "symbole": "XBT",
             "crypto": "Bitcoin",
-            "capitalisation_eur": 940534945200
+            "capitalisation_eur": 888997955274
         },
         {
             "id": "XETHZEUR",
@@ -2915,7 +2915,7 @@
             "nom": "ETH/EUR",
             "symbole": "ETH",
             "crypto": "Ethereum",
-            "capitalisation_eur": 184907700647
+            "capitalisation_eur": 177336933381
         },
         {
             "id": "USDTEUR",
@@ -2923,7 +2923,7 @@
             "nom": "USDT/EUR",
             "symbole": "USDT",
             "crypto": "Tether",
-            "capitalisation_eur": 160377313328
+            "capitalisation_eur": 160215348594
         },
         {
             "id": "USDCEUR",
@@ -2931,7 +2931,7 @@
             "nom": "USDC/EUR",
             "symbole": "USDC",
             "crypto": "USDC",
-            "capitalisation_eur": 65302300221
+            "capitalisation_eur": 65142389550
         },
         {
             "id": "BNBEUR",
@@ -2939,7 +2939,7 @@
             "nom": "BNB/EUR",
             "symbole": "BNB",
             "crypto": "BNB",
-            "capitalisation_eur": 58009625307
+            "capitalisation_eur": 55182597592
         },
         {
             "id": "XXRPZEUR",
@@ -2947,7 +2947,7 @@
             "nom": "XRP/EUR",
             "symbole": "XRP",
             "crypto": "XRP",
-            "capitalisation_eur": 44827360098
+            "capitalisation_eur": 43429565061
         },
         {
             "id": "SOLEUR",
@@ -2955,7 +2955,7 @@
             "nom": "SOL/EUR",
             "symbole": "SOL",
             "crypto": "Solana",
-            "capitalisation_eur": 33962306022
+            "capitalisation_eur": 32464138673
         },
         {
             "id": "TRXEUR",
@@ -2963,7 +2963,7 @@
             "nom": "TRX/EUR",
             "symbole": "TRX",
             "crypto": "TRON",
-            "capitalisation_eur": 25814660086
+            "capitalisation_eur": 25644982376
         },
         {
             "id": "XZECZEUR",
@@ -2971,7 +2971,7 @@
             "nom": "ZEC/EUR",
             "symbole": "ZEC",
             "crypto": "Zcash",
-            "capitalisation_eur": 16298736170
+            "capitalisation_eur": 15992572676
         },
         {
             "id": "HYPEEUR",
@@ -2979,7 +2979,7 @@
             "nom": "HYPE/EUR",
             "symbole": "HYPE",
             "crypto": "Hyperliquid",
-            "capitalisation_eur": 15652058479
+            "capitalisation_eur": 15288896680
         },
         {
             "id": "USDSEUR",
@@ -2987,7 +2987,7 @@
             "nom": "USDS/EUR",
             "symbole": "USDS",
             "crypto": "USDS",
-            "capitalisation_eur": 7410112921
+            "capitalisation_eur": 7681232273
         },
         {
             "id": "XXMRZEUR",
@@ -2995,7 +2995,7 @@
             "nom": "XMR/EUR",
             "symbole": "XMR",
             "crypto": "Monero",
-            "capitalisation_eur": 7145789226
+            "capitalisation_eur": 6864832823
         },
         {
             "id": "WBTEUR",
@@ -3003,7 +3003,7 @@
             "nom": "WBT/EUR",
             "symbole": "WBT",
             "crypto": "WhiteBIT Coin",
-            "capitalisation_eur": 5634944897
+            "capitalisation_eur": 5349167425
         },
         {
             "id": "LINKEUR",
@@ -3011,7 +3011,7 @@
             "nom": "LINK/EUR",
             "symbole": "LINK",
             "crypto": "Chainlink",
-            "capitalisation_eur": 5462504479
+            "capitalisation_eur": 5236030960
         },
         {
             "id": "USDEEUR",
@@ -3019,7 +3019,7 @@
             "nom": "USDE/EUR",
             "symbole": "USDE",
             "crypto": "Ethena USDe",
-            "capitalisation_eur": 4811597496
+            "capitalisation_eur": 4807784404
         },
         {
             "id": "ADAEUR",
@@ -3027,7 +3027,7 @@
             "nom": "ADA/EUR",
             "symbole": "ADA",
             "crypto": "Cardano",
-            "capitalisation_eur": 4425179323
+            "capitalisation_eur": 4288201845
         },
         {
             "id": "DAIEUR",
@@ -3035,7 +3035,7 @@
             "nom": "DAI/EUR",
             "symbole": "DAI",
             "crypto": "Dai",
-            "capitalisation_eur": 4054718317
+            "capitalisation_eur": 4058897242
         },
         {
             "id": "CCEUR",
@@ -3043,7 +3043,7 @@
             "nom": "CC/EUR",
             "symbole": "CC",
             "crypto": "Canton",
-            "capitalisation_eur": 3974496921
+            "capitalisation_eur": 3706406410
         },
         {
             "id": "XXLMZEUR",
@@ -3051,7 +3051,7 @@
             "nom": "XLM/EUR",
             "symbole": "XLM",
             "crypto": "Stellar",
-            "capitalisation_eur": 3605530528
+            "capitalisation_eur": 3489476440
         },
         {
             "id": "BCHEUR",
@@ -3059,7 +3059,7 @@
             "nom": "BCH/EUR",
             "symbole": "BCH",
             "crypto": "Bitcoin Cash",
-            "capitalisation_eur": 3515282147
+            "capitalisation_eur": 3378809074
         },
         {
             "id": "NEAREUR",
@@ -3067,7 +3067,7 @@
             "nom": "NEAR/EUR",
             "symbole": "NEAR",
             "crypto": "NEAR Protocol",
-            "capitalisation_eur": 3117290939
+            "capitalisation_eur": 3160595870
         },
         {
             "id": "XLTCZEUR",
@@ -3075,7 +3075,7 @@
             "nom": "LTC/EUR",
             "symbole": "LTC",
             "crypto": "Litecoin",
-            "capitalisation_eur": 2960019703
+            "capitalisation_eur": 2845790820
         },
         {
             "id": "UNIEUR",
@@ -3083,7 +3083,7 @@
             "nom": "UNI/EUR",
             "symbole": "UNI",
             "crypto": "Uniswap",
-            "capitalisation_eur": 2767562974
+            "capitalisation_eur": 2626441651
         },
         {
             "id": "AVAXEUR",
@@ -3091,7 +3091,7 @@
             "nom": "AVAX/EUR",
             "symbole": "AVAX",
             "crypto": "Avalanche",
-            "capitalisation_eur": 2329589681
+            "capitalisation_eur": 2249274743
         },
         {
             "id": "SUIEUR",
@@ -3099,7 +3099,7 @@
             "nom": "SUI/EUR",
             "symbole": "SUI",
             "crypto": "Sui",
-            "capitalisation_eur": 2163170302
+            "capitalisation_eur": 2085338675
         },
         {
             "id": "HBAREUR",
@@ -3107,23 +3107,7 @@
             "nom": "HBAR/EUR",
             "symbole": "HBAR",
             "crypto": "Hedera",
-            "capitalisation_eur": 1813319025
-        },
-        {
-            "id": "TAOEUR",
-            "altname": "TAOEUR",
-            "nom": "TAO/EUR",
-            "symbole": "TAO",
-            "crypto": "Bittensor",
-            "capitalisation_eur": 1725383178
-        },
-        {
-            "id": "SHIBEUR",
-            "altname": "SHIBEUR",
-            "nom": "SHIB/EUR",
-            "symbole": "SHIB",
-            "crypto": "Shiba Inu",
-            "capitalisation_eur": 1656589992
+            "capitalisation_eur": 1736577605
         },
         {
             "id": "VVVEUR",
@@ -3131,7 +3115,7 @@
             "nom": "VVV/EUR",
             "symbole": "VVV",
             "crypto": "Venice Token",
-            "capitalisation_eur": 1653073724
+            "capitalisation_eur": 1703782134
         },
         {
             "id": "QNTEUR",
@@ -3139,15 +3123,23 @@
             "nom": "QNT/EUR",
             "symbole": "QNT",
             "crypto": "Quant",
-            "capitalisation_eur": 1572382420
+            "capitalisation_eur": 1639903663
         },
         {
-            "id": "ENAEUR",
-            "altname": "ENAEUR",
-            "nom": "ENA/EUR",
-            "symbole": "ENA",
-            "crypto": "Ethena",
-            "capitalisation_eur": 1571102782
+            "id": "SHIBEUR",
+            "altname": "SHIBEUR",
+            "nom": "SHIB/EUR",
+            "symbole": "SHIB",
+            "crypto": "Shiba Inu",
+            "capitalisation_eur": 1610442917
+        },
+        {
+            "id": "TAOEUR",
+            "altname": "TAOEUR",
+            "nom": "TAO/EUR",
+            "symbole": "TAO",
+            "crypto": "Bittensor",
+            "capitalisation_eur": 1598242826
         },
         {
             "id": "CROEUR",
@@ -3155,15 +3147,15 @@
             "nom": "CRO/EUR",
             "symbole": "CRO",
             "crypto": "Cronos",
-            "capitalisation_eur": 1562975322
+            "capitalisation_eur": 1551289223
         },
         {
-            "id": "PEPEEUR",
-            "altname": "PEPEEUR",
-            "nom": "PEPE/EUR",
-            "symbole": "PEPE",
-            "crypto": "Pepe",
-            "capitalisation_eur": 1489089681
+            "id": "ENAEUR",
+            "altname": "ENAEUR",
+            "nom": "ENA/EUR",
+            "symbole": "ENA",
+            "crypto": "Ethena",
+            "capitalisation_eur": 1521438458
         },
         {
             "id": "PAXGEUR",
@@ -3171,7 +3163,7 @@
             "nom": "PAXG/EUR",
             "symbole": "PAXG",
             "crypto": "PAX Gold",
-            "capitalisation_eur": 1456709480
+            "capitalisation_eur": 1452331603
         },
         {
             "id": "USDDEUR",
@@ -3179,7 +3171,15 @@
             "nom": "USDD/EUR",
             "symbole": "USDD",
             "crypto": "USDD",
-            "capitalisation_eur": 1406468051
+            "capitalisation_eur": 1410023163
+        },
+        {
+            "id": "PEPEEUR",
+            "altname": "PEPEEUR",
+            "nom": "PEPE/EUR",
+            "symbole": "PEPE",
+            "crypto": "Pepe",
+            "capitalisation_eur": 1372649989
         },
         {
             "id": "AAVEEUR",
@@ -3187,7 +3187,7 @@
             "nom": "AAVE/EUR",
             "symbole": "AAVE",
             "crypto": "Aave",
-            "capitalisation_eur": 1380623374
+            "capitalisation_eur": 1328825902
         },
         {
             "id": "PUMPEUR",
@@ -3195,7 +3195,7 @@
             "nom": "PUMP/EUR",
             "symbole": "PUMP",
             "crypto": "Pump.fun",
-            "capitalisation_eur": 1196362064
+            "capitalisation_eur": 1142653150
         },
         {
             "id": "JSTEUR",
@@ -3203,7 +3203,7 @@
             "nom": "JST/EUR",
             "symbole": "JST",
             "crypto": "JUST",
-            "capitalisation_eur": 1108390236
+            "capitalisation_eur": 1092476878
         },
         {
             "id": "MORPHOEUR",
@@ -3211,15 +3211,7 @@
             "nom": "MORPHO/EUR",
             "symbole": "MORPHO",
             "crypto": "Morpho",
-            "capitalisation_eur": 986310280
-        },
-        {
-            "id": "ALGOEUR",
-            "altname": "ALGOEUR",
-            "nom": "ALGO/EUR",
-            "symbole": "ALGO",
-            "crypto": "Algorand",
-            "capitalisation_eur": 956224209
+            "capitalisation_eur": 937006386
         },
         {
             "id": "SKYEUR",
@@ -3227,7 +3219,7 @@
             "nom": "SKY/EUR",
             "symbole": "SKY",
             "crypto": "Sky",
-            "capitalisation_eur": 945830097
+            "capitalisation_eur": 927624055
         },
         {
             "id": "ASTEREUR",
@@ -3235,15 +3227,15 @@
             "nom": "ASTER/EUR",
             "symbole": "ASTER",
             "crypto": "Aster",
-            "capitalisation_eur": 943928613
+            "capitalisation_eur": 910956623
         },
         {
-            "id": "WLDEUR",
-            "altname": "WLDEUR",
-            "nom": "WLD/EUR",
-            "symbole": "WLD",
-            "crypto": "Worldcoin",
-            "capitalisation_eur": 869954828
+            "id": "ALGOEUR",
+            "altname": "ALGOEUR",
+            "nom": "ALGO/EUR",
+            "symbole": "ALGO",
+            "crypto": "Algorand",
+            "capitalisation_eur": 898611862
         },
         {
             "id": "DOTEUR",
@@ -3251,7 +3243,15 @@
             "nom": "DOT/EUR",
             "symbole": "DOT",
             "crypto": "Polkadot",
-            "capitalisation_eur": 854862340
+            "capitalisation_eur": 817794451
+        },
+        {
+            "id": "WLDEUR",
+            "altname": "WLDEUR",
+            "nom": "WLD/EUR",
+            "symbole": "WLD",
+            "crypto": "Worldcoin",
+            "capitalisation_eur": 811361389
         },
         {
             "id": "BGBEUR",
@@ -3259,7 +3259,7 @@
             "nom": "BGB/EUR",
             "symbole": "BGB",
             "crypto": "Bitget Token",
-            "capitalisation_eur": 800855719
+            "capitalisation_eur": 782554888
         },
         {
             "id": "ICPEUR",
@@ -3267,7 +3267,7 @@
             "nom": "ICP/EUR",
             "symbole": "ICP",
             "crypto": "Internet Computer",
-            "capitalisation_eur": 738872247
+            "capitalisation_eur": 698540253
         },
         {
             "id": "XETCZEUR",
@@ -3275,7 +3275,7 @@
             "nom": "ETC/EUR",
             "symbole": "ETC",
             "crypto": "Ethereum Classic",
-            "capitalisation_eur": 703147267
+            "capitalisation_eur": 676348317
         },
         {
             "id": "EURCVEUR",
@@ -3283,15 +3283,15 @@
             "nom": "EURCV/EUR",
             "symbole": "EURCV",
             "crypto": "EUR CoinVertible",
-            "capitalisation_eur": 664690862
+            "capitalisation_eur": 664750860
         },
         {
-            "id": "ARBEUR",
-            "altname": "ARBEUR",
-            "nom": "ARB/EUR",
-            "symbole": "ARB",
-            "crypto": "Arbitrum",
-            "capitalisation_eur": 642673694
+            "id": "NIGHTEUR",
+            "altname": "NIGHTEUR",
+            "nom": "NIGHT/EUR",
+            "symbole": "NIGHT",
+            "crypto": "Midnight",
+            "capitalisation_eur": 640107747
         },
         {
             "id": "PIEUR",
@@ -3299,7 +3299,7 @@
             "nom": "PI/EUR",
             "symbole": "PI",
             "crypto": "Pi Network",
-            "capitalisation_eur": 640404133
+            "capitalisation_eur": 629758512
         }
     ]
 }
